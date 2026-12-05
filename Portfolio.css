@@ -201,3 +201,64 @@ body {
     line-height: 1.4;
 }
 
+
+
+/* About Page */
+
+.about-info {
+    grid-column: span 12;
+}
+
+.about-info img {
+    width: 35%;
+    height: 400px;
+    object-fit: cover;
+    box-shadow: 10px 10px 10px #999;
+    float: left;
+    margin-right: 24px;
+}
+
+.about-info h2 {
+    font-size: 36px;
+    margin: 0;
+    border-bottom: 5px solid black;
+    font-family: "Londrina Shadow", sans-serif;
+}
+
+.about-info p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.about-interests {
+    grid-column: span 12;
+}
+
+.about-interests h2 {
+    font-size: 36px;
+    margin: 0;
+    border-bottom: 5px solid black;
+    font-family: "Londrina Shadow", sans-serif;
+}
+
+.about-interests p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.about-experience {
+    grid-column: span 12;
+}
+
+.about-experience h2 {
+    font-size: 36px;
+    margin: 0;
+    border-bottom: 5px solid black;
+    font-family: "Londrina Shadow", sans-serif;
+}
+
+.about-experience p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
